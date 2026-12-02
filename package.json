@@ -29,7 +29,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/USERNAME/dsh-pwsh-guard.git"
+    "url": "git+https://github.com/550W/dsh-pwsh-guard.git"
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "~4.1.0",
