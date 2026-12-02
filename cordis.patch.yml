@@ -1,0 +1,8 @@
+# dsh-pwsh-guard 组合包层
+# 安装后由 profile 的 dsh.profile.bundles 引入本包时应用。
+# insert 是增补，不覆盖任何内置行；用户可在自己 profile 的
+# cordis.patch.yml 里按 id 覆盖这一行。
+
+- insert:
+    - id: pwsh-guard
+      name: dsh-pwsh-guard
