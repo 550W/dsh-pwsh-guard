@@ -1,7 +1,7 @@
 {
   "name": "dsh-pwsh-guard",
   "version": "0.1.0",
-  "description": "DSH 执行前守卫：拦截对只读自动变量赋值与越界删除命令，打回模型重写",
+  "description": "Pre-dispatch guard for DSH: denies dangerous PowerShell (assignment to read-only auto variables, deletes targeting the user home) and hands the command back to the model to rewrite.",
   "type": "module",
   "main": "index.js",
   "files": [
